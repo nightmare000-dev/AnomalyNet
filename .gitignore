@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Данные и модели (генерируемые, тяжёлые) ---
+data/
+models/
+
+# --- Сетевые дампы и артефакты ---
+*.pcap
+*.pcapng
+*.csv
+*.db
+*.sqlite
+*.joblib
+*.pkl
+
+# --- Секреты и конфиг ---
+.env
+.env.*
+
+# --- Тесты и инструменты ---
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+.DS_Store
