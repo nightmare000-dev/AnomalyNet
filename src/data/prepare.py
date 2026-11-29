@@ -18,4 +18,4 @@ def prepare_file(filename: str | Path) -> None:
     df.to_csv(PATH_TO_PROCESSED / "prepared_dataset.csv", index=False)
 
 if __name__ == "__main__":
-    prepare_file(PATH_TO_RAW / "Wednesday-workingHours.pcap_ISCX.csv")
+    prepare_file(PATH_TO_RAW / "all_in_one.csv")
