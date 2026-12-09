@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Детектор сетевых атак (CICIDS2017)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="page">
+    <h1>Анализ сетевого трафика</h1>
+    <p class="lead">Загрузите CSV с признаками потоков (CICIDS2017). Модель проверит каждый поток и покажет, есть ли в файле атака.</p>
+
+    <section class="stage" id="drop" data-state="idle">
+      <input type="file" id="csvInput" accept=".csv,text/csv" hidden />
+
+      <div aria-live="polite">
+        <h2 class="verdict" id="verdict">Файл не выбран</h2>
+        <p class="verdict-sub" id="verdictSub">Перетащите CSV сюда или выберите его на компьютере.</p>
+      </div>
+
+      <div class="strip" id="strip" aria-hidden="true"></div>
+      <div class="axis" aria-hidden="true">
+        <span>начало файла</span>
+        <span>конец файла</span>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="uploadBtn" class="btn">Выбрать CSV</button>
+        <p id="fileName" class="file-name"></p>
+      </div>
+    </section>
+
+    <section class="log" id="logWrap" hidden>
+      <h2>Предыдущие проверки</h2>
+      <ul id="log"></ul>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
