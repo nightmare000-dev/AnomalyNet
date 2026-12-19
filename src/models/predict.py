@@ -6,8 +6,6 @@ import pandas as pd
 from src.config.paths import PATH_TO_MODELS, PATH_TO_RAW, PATH_TO_PROCESSED
 from src.data.prepare import prepare_file
 
-# load model
-# model = joblib.load(PATH_TO_MODELS / "model.joblib")
 
 def classify_traffic(model, filename=PATH_TO_PROCESSED / "test.csv"):
 

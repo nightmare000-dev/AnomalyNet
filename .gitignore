@@ -23,6 +23,9 @@ venv/
 .env
 .env.*
 
+# --- Логи ---
+logs/
+
 # --- Тесты и инструменты ---
 .pytest_cache/
 .ruff_cache/
