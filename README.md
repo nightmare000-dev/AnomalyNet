@@ -139,7 +139,7 @@ pip install fastapi uvicorn python-multipart scikit-learn pandas numpy joblib \
 ## Данные и обучение модели
 
 Датасет в репозиторий не входит. Скачайте **CIC-IDS2017** (раздел `MachineLearningCSV` / `MachineLearningCVE`,
-ссылка в разделе [Источник данных](#источник-данных)) и положите файлы в `data/raw/`.
+ссылка в разделе [Источник данных](https://www.unb.ca/cic/datasets/ids-2017.html)) и положите файлы в `data/raw/`.
 В проекте восемь исходных файлов объединены в один `data/raw/all_in_one.csv` (около 3 млн строк).
 
 Команды запускаются из корня проекта:
@@ -176,7 +176,7 @@ python bot/main_bot.py
 
 ## Настройки
 
-Секреты хранятся в файле `.env` в корне проекта (он не попадает в git):
+Секреты хранятся в файле `.env` в корне проекта:
 
 ```env
 BOT_TOKEN=токен_от_BotFather
