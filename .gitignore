@@ -26,6 +26,9 @@ venv/
 # --- Логи ---
 logs/
 
+# --- Структура проекта ---
+project_tree.txt
+
 # --- Тесты и инструменты ---
 .pytest_cache/
 .ruff_cache/
